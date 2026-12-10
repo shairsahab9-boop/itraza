@@ -1037,6 +1037,84 @@ footer a {
     }
 }
 
+
+/* ===== PRINT & OFFICE: SKY BLUE + WHITE ===== */
+.print-office-section {
+    margin: 35px 0 45px;
+    clear: both;
+}
+.print-office-section .category-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0 18px;
+    padding: 12px 16px;
+    background: #e0f2fe;
+    border-left: 5px solid #0284c7;
+    border-radius: 10px;
+}
+.print-office-section .category-title i { color: #0284c7; font-size: 22px; }
+.print-office-section .category-title h2 {
+    color: #075985; font-size: 21px; font-weight: 700; margin: 0;
+}
+.print-office-section .category-title span {
+    flex: 1; height: 2px; background: #7dd3fc;
+}
+.print-office-section .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 220px));
+    justify-content: start;
+    align-items: stretch;
+    gap: 16px;
+    width: 100%;
+}
+.print-office-section .card {
+    width: 100%; max-width: 220px; min-width: 0;
+    background: #fff; border: 1px solid #bae6fd;
+    border-radius: 12px; overflow: hidden;
+    box-shadow: 0 3px 12px rgba(2,132,199,.09);
+    transition: .25s ease;
+}
+.print-office-section .card:hover {
+    transform: translateY(-4px); border-color: #0284c7;
+    box-shadow: 0 8px 20px rgba(2,132,199,.16);
+}
+.print-office-section .card-img {
+    height: 135px; overflow: hidden; background: #e0f2fe;
+}
+.print-office-section .card-img img {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+}
+.print-office-section .card-body { padding: 13px; }
+.print-office-section .card-body h3 {
+    color: #075985; font-size: 17px; margin: 0 0 8px;
+}
+.print-office-section .tag {
+    display: inline-block; background: #e0f2fe; color: #0369a1;
+    border: 1px solid #bae6fd; padding: 4px 9px;
+    border-radius: 20px; font-size: 10px; font-weight: 700;
+}
+.print-office-section .card-body p {
+    color: #475569; font-size: 12px; line-height: 1.6; margin: 10px 0;
+}
+.print-office-section .action-row { margin-top: 12px; }
+.print-office-section .buy-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 9px; background: #0284c7; color: #fff;
+    border-radius: 7px; text-decoration: none; font-size: 13px;
+    font-weight: 700; transition: background .2s ease;
+}
+.print-office-section .buy-btn:hover { background: #0369a1; }
+@media (max-width: 480px) {
+    .print-office-section .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+    }
+    .print-office-section .card { max-width: 100%; }
+    .print-office-section .card-img { height: 110px; }
+    .print-office-section .card-body { padding: 10px; }
+    .print-office-section .category-title h2 { font-size: 16px; }
+}
+
 </style>
 </head>
 
@@ -1177,90 +1255,54 @@ footer a {
             IT scrap, electronic equipment and e-waste from single items to bulk stock across the UAE.
         </p>
 
-        <div class="grid-4">
+        <!-- PRINT & OFFICE SECTION -->
+<section class="print-office-section">
+    <div class="category-title">
+        <i class="fas fa-print"></i>
+        <h2>Printers & Office Electronics</h2>
+        <span></span>
+    </div>
 
-<div class="item-card">
-    <div class="product-card">
+    <div class="products">
+        <div class="card">
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85"
+                     alt="Printers and office equipment buyer UAE" loading="lazy">
+            </div>
+            <div class="card-body">
+                <h3>Printers</h3>
+                <span class="tag">LASER / INKJET</span>
+                <p>Laser, inkjet and office printers from different manufacturers.</p>
+                <div class="action-row">
+                    <a class="action buy-btn"
+                       href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Printers."
+                       target="_blank" rel="noopener noreferrer">
+                        Sell <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
 
-    <span class="discount-badge">
-        <i class="fas fa-tags"></i>
-        <span>SPECIAL DISCOUNT</span>
-    </span>
-
-    <span class="discount-percent">20%</span>
-
-    <!-- Your Product Image and Details Here -->
-
-</div>
-   <!-- NEW START -->
-    <!-- PRINT & OFFICE -->
-
-<div class="category-title">
-
-<i class="fas fa-print"></i>
-
-<h2>Printers & Office Electronics</h2>
-
-<span></span>
-
-</div>
-
-<div class="products">
-
-<!-- PRINTER -->
-
-<div class="card">
-
-<div class="card-img">
-
-<img
-src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85"
-alt="Printers and office equipment buyer UAE"
-loading="lazy">
-
-</div>
-
-<div class="card-body">
-
-<h3>Printers</h3>
-
-<span class="tag">LASER / INKJET</span>
-
-<p>
-Laser, inkjet and office printers from different manufacturers.
-</p>
-
-<div class="action-row">
-
-<a
-class="action buy-btn"
-href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Printers."
-target="_blank"
-rel="noopener noreferrer">
-
-Sell <i class="fab fa-whatsapp"></i>
-
-</a>
-
-</div>
-
-</div>
-</div>
-
-<!-- OFFICE -->
-
-<div class="card">
-
-<div class="card-img">
-
-<img
-src="office it equipment.jpg"
-alt="Office IT equipment buyer in UAE"
-loading="lazy">
-
-</div>
-</div>
-<!-- NEW END -->
+        <div class="card">
+            <div class="card-img">
+                <img src="office it equipment.jpg"
+                     alt="Office IT equipment buyer in UAE" loading="lazy">
+            </div>
+            <div class="card-body">
+                <h3>Office IT Equipment</h3>
+                <span class="tag">OFFICE ELECTRONICS</span>
+                <p>Office computers, accessories and electronic equipment in working or non-working condition.</p>
+                <div class="action-row">
+                    <a class="action buy-btn"
+                       href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20IT%20Equipment."
+                       target="_blank" rel="noopener noreferrer">
+                        Sell <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 
     <!-- ===== WHY US ===== -->
