@@ -1115,6 +1115,56 @@ footer a {
     .print-office-section .category-title h2 { font-size: 16px; }
 }
 grid-template-columns: repeat(2, minmax(0, 220px));
+    
+/* OFFICE PRODUCTS - 4 CARDS PER ROW */
+
+.office-products-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.office-products-grid .card {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.office-products-grid .card-img img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+.office-products-grid .card-body {
+    padding: 14px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .office-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .office-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .office-products-grid .card-img img {
+        height: 115px;
+    }
+
+    .office-products-grid .card-body {
+        padding: 10px;
+    }
+}
+
 </style>
 </head>
 
@@ -1263,84 +1313,131 @@ grid-template-columns: repeat(2, minmax(0, 220px));
         <span></span>
     </div>
 
-    <div class="products">
-        <div class="card">
-            <div class="card-img">
-                <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85"
-                     alt="Printers and office equipment buyer UAE" loading="lazy">
-            </div>
-            <div class="card-body">
-                <h3>Printers</h3>
-                <span class="tag">LASER / INKJET</span>
-                <p>Laser, inkjet and office printers from different manufacturers.</p>
-                <div class="action-row">
-                    <a class="action buy-btn"
-                       href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Printers."
-                       target="_blank" rel="noopener noreferrer">
-                        Sell <i class="fab fa-whatsapp"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
 
-        <div class="card">
-            <div class="card-img">
-                <img src="office it equipment.jpg"
-                     alt="Office IT equipment buyer in UAE" loading="lazy">
-            </div>
-            <div class="card-body">
-                <h3>Office IT Equipment</h3>
-                <span class="tag">OFFICE ELECTRONICS</span>
-                <p>Office computers, accessories and electronic equipment in working or non-working condition.</p>
-                <div class="action-row">
-                    <a class="action buy-btn"
-                       href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20IT%20Equipment."
-                       target="_blank" rel="noopener noreferrer">
-                        Sell <i class="fab fa-whatsapp"></i>
-                    </a>
-                </div>
+<div class="products office-products-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85" alt="Printers" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Printers</h3>
+            <span class="tag">LASER / INKJET</span>
+            <p>Laser, inkjet and office printers from different manufacturers.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Printers." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
             </div>
         </div>
     </div>
-    <!-- PRODUCT 3: SCANNERS -->
-<div class="card">
-    <div class="card-img">
-        <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
-             alt="Office scanners" loading="lazy">
-    </div>
-    <div class="card-body">
-        <h3>Office Scanners</h3>
-        <span class="tag">DOCUMENT SCANNERS</span>
-        <p>We buy document scanners and professional office scanning equipment.</p>
-        <div class="action-row">
-            <a class="action buy-btn"
-               href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Scanners."
-               target="_blank" rel="noopener noreferrer">
-                Sell <i class="fab fa-whatsapp"></i>
-            </a>
+
+    <!-- PRODUCT 2 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85" alt="Office IT Equipment" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office IT Equipment</h3>
+            <span class="tag">OFFICE ELECTRONICS</span>
+            <p>Office computers, accessories and electronic equipment.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20IT%20Equipment." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
         </div>
     </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85" alt="Office Scanners" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office Scanners</h3>
+            <span class="tag">DOCUMENT SCANNERS</span>
+            <p>Document scanners and professional office scanning equipment.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Scanners." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1563770660941-10a63607739e?auto=format&fit=crop&w=900&q=85" alt="Photocopier Machines" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Photocopier Machines</h3>
+            <span class="tag">COPIER MACHINES</span>
+            <p>Commercial photocopiers and multifunction copier machines.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Photocopiers." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Office Computers" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office Computers</h3>
+            <span class="tag">DESKTOP SYSTEMS</span>
+            <p>Desktop computers and complete office computer systems.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Computers." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=85" alt="Office Monitors" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office Monitors</h3>
+            <span class="tag">LCD / LED</span>
+            <p>LCD and LED monitors for office and business use.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Monitors." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 7 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Office Equipment" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office Equipment</h3>
+            <span class="tag">BUSINESS EQUIPMENT</span>
+            <p>Office electronic equipment and business technology items.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Equipment." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 8 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Office Furniture and Electronics" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Office Electronics</h3>
+            <span class="tag">OFFICE TECHNOLOGY</span>
+            <p>Various office electronic devices and business equipment.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Electronics." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
 </div>
 
-<!-- PRODUCT 4: PHOTOCOPIERS -->
-<div class="card">
-    <div class="card-img">
-        <img src="https://images.unsplash.com/photo-1563770660941-10a63607739e?auto=format&fit=crop&w=900&q=85"
-             alt="Office photocopier machines" loading="lazy">
-    </div>
-    <div class="card-body">
-        <h3>Photocopier Machines</h3>
-        <span class="tag">COPIER MACHINES</span>
-        <p>We buy office photocopiers, multifunction and commercial copier machines.</p>
-        <div class="action-row">
-            <a class="action buy-btn"
-               href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Photocopier%20Machines."
-               target="_blank" rel="noopener noreferrer">
-                Sell <i class="fab fa-whatsapp"></i>
-            </a>
-        </div>
-    </div>
-</div>
 </section>
 
 
