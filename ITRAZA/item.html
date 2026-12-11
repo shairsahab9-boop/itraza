@@ -1106,6 +1106,325 @@ footer a {
     }
 }
 
+
+
+/* ==========================================
+   IT RAZA - COMPLETE SKY BLUE + WHITE THEME
+   One consistent theme for every product section
+========================================== */
+
+:root {
+    --sky: #38BDF8;
+    --sky-dark: #0284C7;
+    --sky-deep: #075985;
+    --sky-pale: #E0F2FE;
+    --sky-light: #F0F9FF;
+    --white: #FFFFFF;
+    --text: #16324A;
+    --muted: #58758B;
+    --border: #BAE6FD;
+}
+
+/* Main page */
+html, body {
+    background: var(--sky-light) !important;
+    color: var(--text) !important;
+}
+
+/* Header and navigation */
+header,
+nav {
+    background: var(--sky-dark) !important;
+}
+
+header {
+    border-bottom: 1px solid var(--sky) !important;
+    box-shadow: 0 5px 22px rgba(2, 132, 199, .16) !important;
+}
+
+.logo-text strong,
+nav a,
+.menu-toggle {
+    color: var(--white) !important;
+}
+
+.logo-text strong span,
+.logo-text small {
+    color: var(--white) !important;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--white) !important;
+    border-bottom-color: var(--white) !important;
+}
+
+/* Back navigation */
+.back-row {
+    background: var(--sky-light) !important;
+}
+
+.back-btn {
+    background: var(--white) !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.back-btn i {
+    color: var(--sky-dark) !important;
+}
+
+.back-btn:hover {
+    background: var(--sky-dark) !important;
+    color: var(--white) !important;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #0284C7 0%, #38BDF8 58%, #7DD3FC 100%) !important;
+    border-bottom: 5px solid var(--white) !important;
+}
+
+.hero h1,
+.hero p {
+    color: var(--white) !important;
+}
+
+.hero h1 span {
+    color: #E0F2FE !important;
+}
+
+.hero .badge,
+.badge {
+    background: var(--white) !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid var(--white) !important;
+}
+
+.hero-image {
+    border: 2px solid rgba(255,255,255,.8) !important;
+    box-shadow: 0 12px 35px rgba(7, 89, 133, .22) !important;
+}
+
+/* Section backgrounds and headings */
+.section {
+    background: var(--sky-light) !important;
+}
+
+.section-title h2,
+.category-title h2,
+.ewaste-content h2,
+.cta h2 {
+    color: var(--sky-deep) !important;
+}
+
+.section-title h2 span,
+.ewaste-content h2 span,
+.cta h2 span,
+.category-title i {
+    color: var(--sky-dark) !important;
+}
+
+.section-title p,
+.hero p,
+.card p,
+.ewaste-content p,
+.notice,
+.cta p {
+    color: var(--muted) !important;
+}
+
+.title-line {
+    background: var(--sky) !important;
+}
+
+.category-title span {
+    background: var(--border) !important;
+}
+
+/* All product cards - including every category */
+.products .card,
+.card,
+.product-card,
+.item-card {
+    background: var(--white) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text) !important;
+    box-shadow: 0 6px 20px rgba(2, 132, 199, .07) !important;
+}
+
+.products .card:hover,
+.card:hover,
+.product-card:hover,
+.item-card:hover {
+    border-color: var(--sky) !important;
+    box-shadow: 0 14px 30px rgba(2, 132, 199, .16) !important;
+}
+
+.card-img {
+    background: var(--sky-pale) !important;
+}
+
+.card-body,
+.card h3,
+.product-card h3,
+.item-card h3 {
+    color: var(--sky-deep) !important;
+}
+
+.tag {
+    background: var(--sky-pale) !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid var(--sky) !important;
+}
+
+/* Product action buttons */
+.action,
+.buy-btn,
+.hero-btn,
+.cta-wa {
+    border-radius: 9px !important;
+}
+
+.buy-btn,
+.buy,
+.cta-wa,
+.float-wa {
+    background: #25D366 !important;
+    color: var(--white) !important;
+}
+
+.buy-btn:hover,
+.buy:hover,
+.cta-wa:hover {
+    background: #1DA851 !important;
+    color: var(--white) !important;
+}
+
+/* E-waste feature card */
+.ewaste-card {
+    background: var(--white) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 15px 40px rgba(2, 132, 199, .10) !important;
+}
+
+.ewaste-card:hover {
+    border-color: var(--sky) !important;
+}
+
+.ewaste-image::after {
+    background: linear-gradient(180deg, transparent 45%, rgba(7, 89, 133, .48)) !important;
+}
+
+.ewaste-badge {
+    background: var(--white) !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid var(--sky) !important;
+}
+
+.ewaste-points div {
+    color: var(--text) !important;
+}
+
+.ewaste-points i {
+    color: var(--sky-dark) !important;
+}
+
+.ewaste-more {
+    background: var(--sky-pale) !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid var(--sky) !important;
+}
+
+.ewaste-more:hover {
+    background: var(--sky-dark) !important;
+    color: var(--white) !important;
+    border-color: var(--sky-dark) !important;
+}
+
+/* Notice and call-to-action */
+.notice {
+    background: var(--white) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.notice strong {
+    color: var(--sky-deep) !important;
+}
+
+.cta {
+    background: linear-gradient(135deg, #E0F2FE, #FFFFFF) !important;
+    border: 1px solid var(--border) !important;
+}
+
+/* Discount badges */
+.discount-badge {
+    background: var(--sky-dark) !important;
+    color: var(--white) !important;
+    border: 1px solid var(--white) !important;
+    box-shadow: 0 5px 15px rgba(2, 132, 199, .25) !important;
+}
+
+.discount-percent {
+    background: var(--white) !important;
+    color: var(--sky-deep) !important;
+    border-color: var(--sky) !important;
+}
+
+/* Footer */
+footer {
+    background: var(--sky-deep) !important;
+    border-top: 4px solid var(--sky) !important;
+}
+
+.footer-logo,
+.footer h3,
+.footer p,
+.footer-links a,
+.contact-line,
+.copyright {
+    color: var(--white) !important;
+}
+
+.footer-logo span,
+.contact-line i {
+    color: #BAE6FD !important;
+}
+
+.footer-links a:hover,
+.social a:hover {
+    color: var(--white) !important;
+    border-color: var(--sky) !important;
+}
+
+.social a {
+    color: var(--white) !important;
+    border-color: rgba(255,255,255,.45) !important;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.25) !important;
+}
+
+/* Back-to-top button */
+.to-top {
+    background: var(--sky-dark) !important;
+    color: var(--white) !important;
+}
+
+/* Mobile navigation */
+@media (max-width: 760px) {
+    nav {
+        background: var(--sky-dark) !important;
+        border-top: 1px solid rgba(255,255,255,.25) !important;
+    }
+
+    nav a {
+        color: var(--white) !important;
+        border-bottom-color: rgba(255,255,255,.18) !important;
+    }
+}
+
 </style>
 </head>
 
