@@ -788,6 +788,126 @@ footer a {
     }
 }
 
+
+/* ===== SKY BLUE + WHITE THEME (FINAL OVERRIDE) ===== */
+:root {
+    --sky-blue: #38BDF8;
+    --sky-dark: #0284C7;
+    --sky-deep: #075985;
+    --sky-pale: #E0F2FE;
+    --white: #FFFFFF;
+    --ink: #123047;
+}
+body {
+    background: #F4FBFF !important;
+    color: var(--ink) !important;
+}
+header {
+    background: var(--sky-dark) !important;
+    border-bottom: 2px solid var(--sky-pale) !important;
+}
+.logo img { display: none !important; }
+.logo-text strong { color: #FFFFFF !important; }
+.logo-text strong span { color: #E0F2FE !important; }
+.logo-text small { color: #FFFFFF !important; }
+nav a { color: #FFFFFF !important; }
+nav a:hover, nav a.active { color: #E0F2FE !important; }
+.menu-toggle { color: #FFFFFF !important; }
+.back-btn {
+    background: #FFFFFF !important;
+    color: var(--sky-deep) !important;
+    border-color: #BAE6FD !important;
+}
+.back-btn i { color: var(--sky-dark) !important; }
+.back-btn:hover {
+    background: var(--sky-dark) !important;
+    color: #FFFFFF !important;
+}
+.hero {
+    background: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 55%, #FFFFFF 100%) !important;
+    border-bottom: 4px solid var(--sky-blue) !important;
+}
+.hero h1 { color: var(--sky-deep) !important; }
+.hero h1 span { color: var(--sky-dark) !important; }
+.hero p { color: #36566B !important; }
+.hero .badge {
+    background: #FFFFFF !important;
+    color: var(--sky-deep) !important;
+    border-color: var(--sky-blue) !important;
+}
+.hero-image { border: 2px solid #7DD3FC !important; }
+.hero-btn, .sell-btn, .cta a {
+    background: var(--sky-dark) !important;
+    color: #FFFFFF !important;
+}
+.hero-btn:hover, .sell-btn:hover, .cta a:hover {
+    background: var(--sky-deep) !important;
+}
+.section { background: #F4FBFF !important; }
+.section-title h2 { color: var(--sky-deep) !important; }
+.section-title h2 span { color: var(--sky-dark) !important; }
+.section-title p { color: #527084 !important; }
+.line { background: var(--sky-blue) !important; }
+.filter {
+    background: #FFFFFF !important;
+    color: var(--sky-deep) !important;
+    border: 1px solid #7DD3FC !important;
+}
+.filter:hover, .filter.active {
+    background: var(--sky-dark) !important;
+    color: #FFFFFF !important;
+    border-color: var(--sky-dark) !important;
+}
+.products .card {
+    background: #FFFFFF !important;
+    border: 1px solid #BAE6FD !important;
+    box-shadow: 0 5px 18px rgba(2, 132, 199, .09) !important;
+}
+.products .card:hover {
+    border-color: var(--sky-dark) !important;
+    box-shadow: 0 10px 24px rgba(2, 132, 199, .16) !important;
+}
+.card-img { background: #E0F2FE !important; }
+.card-body { background: #FFFFFF !important; }
+.card h3 { color: var(--sky-deep) !important; }
+.card .tag {
+    color: var(--sky-deep) !important;
+    background: #E0F2FE !important;
+    border-color: #7DD3FC !important;
+}
+.card p { color: #527084 !important; }
+.card .price { color: var(--sky-deep) !important; }
+.card .price span { color: var(--sky-dark) !important; }
+.cta {
+    background: linear-gradient(135deg, #E0F2FE, #FFFFFF) !important;
+    border: 1px solid #7DD3FC !important;
+    color: var(--sky-deep) !important;
+}
+.cta h2 { color: var(--sky-deep) !important; }
+.cta h2 span { color: var(--sky-dark) !important; }
+.cta p { color: #527084 !important; }
+footer {
+    background: var(--sky-deep) !important;
+    border-top: 4px solid var(--sky-blue) !important;
+}
+.footer-logo, .footer h3 { color: #FFFFFF !important; }
+.footer-logo span { color: #BAE6FD !important; }
+.footer p, .footer a, .contact-line, .copyright { color: #E0F2FE !important; }
+.footer-links a:hover { color: #FFFFFF !important; }
+.contact-line i { color: #7DD3FC !important; }
+.social a {
+    border-color: #7DD3FC !important;
+    color: #FFFFFF !important;
+}
+.to-top {
+    background: var(--sky-dark) !important;
+    color: #FFFFFF !important;
+}
+@media (max-width: 760px) {
+    nav { background: var(--sky-dark) !important; }
+    nav a { color: #FFFFFF !important; }
+}
+
 </style>
 
 </head>
@@ -800,7 +920,6 @@ footer a {
     <div class="container header-flex">
 
     <div class="logo">
-        <img src="logo.png" alt="IT Raza Scrap Buyers UAE logo">
 
         <div class="logo-text">
             <strong>IT <span>RAZA</span></strong>
