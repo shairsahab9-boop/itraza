@@ -1165,6 +1165,75 @@ grid-template-columns: repeat(2, minmax(0, 220px));
     }
 }
 
+
+
+/* ===== COMPLETE SKY BLUE + WHITE THEME ===== */
+:root {
+    --sky: #0ea5e9;
+    --sky-dark: #0369a1;
+    --sky-deep: #075985;
+    --sky-light: #e0f2fe;
+    --sky-border: #bae6fd;
+    --white: #ffffff;
+}
+body { background: #f0f9ff !important; color: #0f2940 !important; }
+header, .stats, footer { background: var(--sky-dark) !important; }
+header { border-bottom: 3px solid var(--sky-border) !important; }
+.logo-text strong, .logo-text small, nav a, .menu-toggle { color: var(--white) !important; }
+.logo-text strong span, nav a:hover, nav a.active { color: #e0f2fe !important; }
+.hero {
+    background: linear-gradient(135deg, #075985 0%, #0ea5e9 100%) !important;
+    border-bottom: 5px solid #bae6fd !important;
+}
+.hero h1 span, .hero .contact-highlight i { color: #e0f2fe !important; }
+.hero .badge, .btn-primary {
+    background: #ffffff !important; color: #0369a1 !important;
+}
+.btn-primary:hover { background: #e0f2fe !important; }
+.btn-outline { border-color: #ffffff !important; color: #ffffff !important; }
+.btn-outline:hover { background: #ffffff !important; color: #0369a1 !important; }
+.whatsapp-btn { background: #25D366 !important; color: #ffffff !important; }
+.section-title span, .item-card i, .why-card i,
+.contact-preview .info i { color: #0284c7 !important; }
+.section-title span::after { background: #38bdf8 !important; }
+.item-card, .why-card, .contact-preview, .products .card {
+    background: #ffffff !important; border-color: #bae6fd !important;
+}
+.item-card:hover, .products .card:hover { border-color: #0284c7 !important; }
+.why-card { border-left-color: #38bdf8 !important; }
+.stats { background: linear-gradient(135deg, #075985, #0284c7) !important; }
+.stats-flex div h3 { color: #e0f2fe !important; }
+footer { border-top: 4px solid #bae6fd !important; color: #e0f2fe !important; }
+footer a { color: #ffffff !important; }
+.product-ticker { background: #075985 !important; border-bottom-color: #bae6fd !important; }
+.ticker-heading { background: #ffffff !important; color: #0369a1 !important; }
+.live-dot { background: #0ea5e9 !important; }
+.ticker-content span, .ticker-content span:nth-child(even) { color: #ffffff !important; }
+.discount-badge { background: #ffffff !important; color: #0369a1 !important; }
+.discount-percent { background: #0369a1 !important; color: #ffffff !important; border-color: #ffffff !important; }
+.category-title { background: #e0f2fe !important; border-left-color: #0ea5e9 !important; }
+.category-title h2, .category-title i { color: #075985 !important; }
+.category-title span { background: #7dd3fc !important; }
+.products .card { border: 1px solid #bae6fd !important; }
+.products .card-body h3 { color: #075985 !important; }
+.products .tag { background: #e0f2fe !important; color: #0369a1 !important; border-color: #bae6fd !important; }
+.products .buy-btn { background: #0284c7 !important; color: #ffffff !important; }
+.products .buy-btn:hover { background: #0369a1 !important; }
+.office-products-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+}
+.office-products-grid .card { max-width: none !important; }
+@media (max-width: 900px) {
+    .office-products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 700px) {
+    nav { background: #0369a1 !important; }
+}
+@media (max-width: 480px) {
+    .office-products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+}
+
 </style>
 </head>
 
@@ -1432,6 +1501,36 @@ grid-template-columns: repeat(2, minmax(0, 220px));
             <p>Various office electronic devices and business equipment.</p>
             <div class="action-row">
                 <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Office%20Electronics." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 9 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=85" alt="Office Laminator Machines" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Laminator Machines</h3>
+            <span class="tag">DOCUMENT LAMINATORS</span>
+            <p>Office laminating machines and document finishing equipment.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Laminator%20Machines." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCT 10 -->
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=900&q=85" alt="Office Paper Shredder" loading="lazy">
+        </div>
+        <div class="card-body">
+            <h3>Paper Shredders</h3>
+            <span class="tag">DOCUMENT SHREDDERS</span>
+            <p>Office paper shredders and document disposal equipment.</p>
+            <div class="action-row">
+                <a class="action buy-btn" href="https://wa.me/971504134208?text=I%20want%20to%20sell%20Paper%20Shredders." target="_blank" rel="noopener noreferrer">Sell <i class="fab fa-whatsapp"></i></a>
             </div>
         </div>
     </div>
